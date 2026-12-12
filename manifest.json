@@ -1,5 +1,5 @@
 {
-  "display_name": "채팅별 연결 프로필 설정",
+  "display_name": "[달] 채팅 기본 프로필",
   "loading_order": 100,
   "dependencies": [
     "connection-manager"
